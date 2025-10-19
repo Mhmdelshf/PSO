@@ -68,6 +68,6 @@ if __name__ == '__main__':
             PSO_prtcl.gbest = gbest
 
     print(min(PSO_swarm, key=attrgetter('fitness')))
-    #print(PSO_swarm.__repr__())
+    print(PSO_swarm.__repr__())
 
 
